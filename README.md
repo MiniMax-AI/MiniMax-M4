@@ -19,6 +19,16 @@
 
 MiniMax-M4 is on the way.
 
+## Introducing MiniMax M4.
+
+2.74T parameters. 66B active. 1M context. Natively multimodal. Powered by our proprietary MSA2.0 and MFalshKV architectures. Flash-like efficiency.
+
+- A new open-weight intelligence frontier beyond frontier silicon
+- A new architecture designed to overcome HBM constraints
+- A new efficient foundation for massive-scale RL, with no signs of saturation
+
+Trained across diverse real-world environments to tackle your hardest problems - or become the foundation of your own frontier model.
+
 ![MiniMax-M4 agentic benchmark results and decoding throughput](figures/M4.png)
 
 ## Contact Us
