@@ -17,7 +17,7 @@
 
 ## Release Status
 
-MiniMax-M4 is currently closed-source.
+MiniMax-M4 is on the way.
 
 ## Contact Us
 
