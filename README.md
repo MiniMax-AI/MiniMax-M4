@@ -21,6 +21,8 @@ We will release the weights soon.
 
 ## Introducing MiniMax M4.
 
+[MiniMax-M4 Technical Report (PDF)](docs/MiniMax_M4_Technical_Report.pdf)
+
 We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with
 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To con-
 tinue scaling model intelligence, we maximize compute efficiency through deep model–system co-
