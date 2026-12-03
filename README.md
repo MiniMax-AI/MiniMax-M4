@@ -19,6 +19,8 @@
 
 MiniMax-M4 is on the way.
 
+![MiniMax-M4 agentic benchmark results and decoding throughput](figures/M4.png)
+
 ## Contact Us
 
 For model inquiries, email [model@minimax.io](mailto:model@minimax.io).
