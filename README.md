@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="60%" src="figures/logo.svg" alt="MiniMax">
+  <img width="100%" src="figures/logo.jpeg" alt="MiniMax M4 — Scaling Model Intelligence Under Compute Constraints">
 </div>
 
 <h1 align="center">MiniMax-M4</h1>
